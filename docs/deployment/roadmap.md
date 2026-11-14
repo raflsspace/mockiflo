@@ -38,7 +38,7 @@
                      ▼           ▼
          ┌───────────────┐   ┌───────────────────────────┐
          │  Mock Engine  │   │ Tunnel Service Registry   │
-         │  (Synthesizer)│   │ (Duplex WebSocket Router) │
+         │ (Synthesizer) │   │ (Duplex WebSocket Router) │
          └───────┬───────┘   └─────────────┬─────────────┘
                  │                         │
                  │                         ▼
@@ -49,7 +49,7 @@
                  │                         │
                  │                         ▼
                  │               ┌───────────────────┐
-                 │               │  localhost:<PORT> │
+                 │               │ localhost:<PORT>  │
                  │               └───────────────────┘
                  │
                  ▼
@@ -63,5 +63,9 @@
 
 ## 📦 Deployment Models
 
-- **Managed Cloud**: Zero-configuration multi-tenant cloud workspaces hosted on high-performance edge infrastructure.
+- **[Managed Cloud](https://mockiflo.com)**: Zero-configuration multi-tenant cloud workspaces hosted on high-performance edge infrastructure.
 - **Self-Hosted (Planned)**: Single-binary and Docker Compose deployments allowing internal enterprise teams to run MockiFlo behind corporate firewalls.
+
+---
+
+[← Back to README](../../README.md) • [Web Docs](https://mockiflo.com/docs)

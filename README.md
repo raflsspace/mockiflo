@@ -2,6 +2,8 @@
 
 > **Intercept & Mock HTTP Traffic Instantly**
 
+[Web Console](https://mockiflo.com) • [Documentation](https://mockiflo.com/docs) • [Pricing](https://mockiflo.com/pricing) • [Dynamic Playground](https://mockiflo.com/tools/dynamic-response)
+
 A lightweight testing utility to inspect live HTTP traffic, debug webhooks, and synthesize realistic mock responses without configuration friction.
 
 ---
@@ -27,7 +29,7 @@ irm https://raw.githubusercontent.com/raflsspace/mockiflo/main/install.ps1 | iex
 ## 🚀 Quickstart
 
 ### 1. Authenticate CLI
-Get your workspace token from the MockiFlo Web Console, then run:
+Get your workspace token from the [MockiFlo Web Console](https://mockiflo.com), then run:
 ```bash
 mockiflo login <YOUR_WORKSPACE_TOKEN>
 ```
@@ -50,7 +52,7 @@ MockiFlo bridges cloud workspace mocking with local environment debugging throug
   Inbound requests appear immediately on your console via Server-Sent Events (SSE), complete with headers, query parameters, latency markers, and foldable JSON/XML payload inspection.
 
 - **[Dynamic Response Synthesizer](docs/capabilities/mock-engine.md)**  
-  Simulate realistic payloads dynamically with UUIDs, timestamps, randomized values, and context variables extracted directly from incoming requests.
+  Simulate realistic payloads dynamically with `{{ $uuid }}`, `{{ $timestamp }}`, `{{ $random_int(...) }}`, string transformations, and context variables (`req.body.*`, `req.headers.*`, `req.query.*`) extracted directly from incoming requests.
 
 - **Latency & Timeout Verification**  
   Inject precise millisecond or second delays to evaluate slow dependencies, edge timeouts, and client cancellation behaviors during integration testing.
@@ -68,12 +70,12 @@ MockiFlo bridges cloud workspace mocking with local environment debugging throug
 
 ## 🛠️ Built-in Tools
 
-- **MockiFlo CLI (`mockiflo`)**  
+- **[MockiFlo CLI (`mockiflo`)](docs/tools/cli-reference.md)**  
   Native companion CLI providing persistent authentication (`mockiflo login`) and instant reverse tunneling (`mockiflo tunnel <PORT>`).
-- **Dynamic Response Playground**  
+- **[Dynamic Response Playground](https://mockiflo.com/tools/dynamic-response)**  
   Interactive template synthesizer to test mock schemas, variables, and generative payloads before saving rules.
-- **Payload Formatter**  
-  Instant JSON & XML beautifier and payload validator.
+- **[Payload Formatter](https://mockiflo.com/tools/payload-formatter)**  
+  Instant JSON & XML beautifier, minifier, and payload validator.
 
 ---
 
@@ -93,7 +95,16 @@ For detailed architectural notes and release milestones, see [Roadmap & Deployme
 
 Explore detailed guides and reference material:
 
+- **Web Portal**: [Official Documentation](https://mockiflo.com/docs) • [Plans & Pricing](https://mockiflo.com/pricing)
 - **Tunneling & CLI**: [Reverse Tunnel Guide](docs/capabilities/tunnel/README.md) • [CLI Reference](docs/tools/cli-reference.md)
 - **Mocking**: [Mock Engine & Dynamic Rules](docs/capabilities/mock-engine.md)
 - **Monitoring**: [Live Traffic Console](docs/capabilities/live-console.md)
 - **Project Roadmap**: [Development Milestones](docs/deployment/roadmap.md)
+
+---
+
+## 💬 Support, Feedback & Legal
+
+- **Bug Reports & Feature Requests**: [Open a GitHub Issue](https://github.com/raflsspace/mockiflo/issues)
+- **Support & Security Inquiries**: [support@mockiflo.com](mailto:support@mockiflo.com)
+- **Legal**: [Terms of Service](https://mockiflo.com/terms) • [Privacy Policy](https://mockiflo.com/privacy)

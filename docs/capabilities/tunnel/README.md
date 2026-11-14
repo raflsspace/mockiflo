@@ -11,7 +11,7 @@ MockiFlo Reverse Tunnel bridges your local machine (`localhost:<port>`) with you
 1. **Multiplexed WebSocket Stream**: The `mockiflo` CLI establishes an outbound WebSocket connection to the MockiFlo edge gateway over HTTPS/WSS (Port 443).
 2. **Selective Forwarding**: Inbound HTTP requests hitting your workspace subdomain are forwarded down the active WebSocket connection to your local machine.
 3. **Local Loopback Dispatch**: The CLI forwards the request to your local service (`http://127.0.0.1:PORT`), captures the exact response, and sends it back up to the caller.
-4. **Resilient Session Preemption**: Built-in connection takeover ensures that laptop sleep cycles or Wi-Fi network switches immediately preempt stale sessions without 409 Conflict errors or reconnection loops.
+4. **Resilient Session Preemption**: Built-in connection takeover ensures that laptop sleep cycles or Wi-Fi network switches immediately preempt stale sessions without `409 Conflict` errors or reconnection loops.
 5. **Full Binary & Text Parity**: Transparently supports JSON, raw streams, Base64-encoded binary files (images, PDFs), and multipart payloads.
 
 ---
@@ -151,3 +151,7 @@ mockiflo tunnel 5000 -s my-api
 - **Heartbeat & Keepalive**: The client and server exchange WebSocket ping/pong frames every 15 seconds. If connectivity drops without a clean TCP teardown, timeout triggers at 45 seconds.
 - **Session Preemption**: If a newer tunnel connects with the same subdomain and a valid token, the older connection is terminated with a clean preemption code (`Session preempted by newer connection`). The previous CLI exits immediately without entering reconnection loops.
 - **Automatic Reconnect**: If the server drops connection due to server deployment or temporary network glitches, the CLI reconnects automatically using exponential backoff with full millisecond jitter (up to 7 attempts).
+
+---
+
+[← Back to README](../../../README.md) • [CLI Reference](../../tools/cli-reference.md) • [Web Docs](https://mockiflo.com/docs)

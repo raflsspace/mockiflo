@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: MockiFlo Documentation
+    url: https://mockiflo.com/docs
+    about: Read CLI installation guides, reverse tunnel configuration, and dynamic template syntax.
+  - name: Support & Security Inquiries
+    url: mailto:support@mockiflo.com
+    about: Contact MockiFlo Support directly for account assistance or private security reports.

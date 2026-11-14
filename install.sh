@@ -50,12 +50,19 @@ echo -e "${BLUE}==>${NC} Downloading binary from GitHub Releases..."
 
 # Download binary to a temporary file
 TMP_FILE="$(mktemp)"
+trap 'rm -f "${TMP_FILE}"' EXIT
+
 if command -v curl >/dev/null 2>&1; then
-    curl -sSL -o "${TMP_FILE}" "${DOWNLOAD_URL}"
+    curl -fsSL -o "${TMP_FILE}" "${DOWNLOAD_URL}"
 elif command -v wget >/dev/null 2>&1; then
     wget -qO "${TMP_FILE}" "${DOWNLOAD_URL}"
 else
     echo -e "${RED}Error: Neither curl nor wget is available.${NC}"
+    exit 1
+fi
+
+if [ ! -s "${TMP_FILE}" ]; then
+    echo -e "${RED}Error: Downloaded binary is empty. Please check GitHub Releases.${NC}"
     exit 1
 fi
 

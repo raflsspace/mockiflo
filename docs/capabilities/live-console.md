@@ -41,3 +41,7 @@ The Live Traffic Console provides instantaneous visibility into every HTTP reque
 To prevent memory leaks and maintain browser responsiveness during high-throughput testing:
 - **Binary Payloads**: Raw binary files (images, PDFs, archives) are truncated in telemetry and marked with size indicators (e.g., `[Binary Data: 512 KB]`) while serving the full content to the caller.
 - **In-Memory Retention**: Ephemeral workspaces keep a circular buffer of recent events in memory, automatically dropping the oldest entries to prevent tab freezing.
+
+---
+
+[← Back to README](../../README.md) • [Mock Engine](mock-engine.md) • [Web Docs](https://mockiflo.com/docs)
