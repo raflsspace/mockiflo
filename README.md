@@ -2,7 +2,7 @@
 
 > **Intercept & Mock HTTP Traffic Instantly**
 
-[Web Console](https://mockiflo.com) • [Documentation](https://mockiflo.com/docs) • [Pricing](https://mockiflo.com/pricing) • [Dynamic Playground](https://mockiflo.com/tools/dynamic-response) • [Text Compare](https://mockiflo.com/tools/text-compare)
+[Web Console](https://mockiflo.com) • [Documentation](https://mockiflo.com/docs) • [Pricing](https://mockiflo.com/pricing) • [Dynamic Playground](https://mockiflo.com/tools/dynamic-response) • [Payload Formatter](https://mockiflo.com/tools/payload-formatter) • [Text Compare](https://mockiflo.com/tools/text-compare)
 
 A lightweight developer utility to inspect live HTTP traffic, debug webhooks, tunnel requests to `localhost`, and synthesize realistic mock responses without configuration friction.
 
