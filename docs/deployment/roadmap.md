@@ -1,22 +1,33 @@
 # Roadmap & Deployment
 
-> Architectural vision and upcoming release milestones for MockiFlo.
+> Architectural vision, recently shipped milestones, and upcoming releases for MockiFlo.
+
+---
+
+## ✅ Recently Shipped
+
+- **[Text Compare & Payload Diff](https://mockiflo.com/tools/text-compare)**  
+  Side-by-side Git-style visual comparison for API responses, JSON configurations, and text payloads—running 100% locally in the browser.
+- **[Dynamic Response Playground](https://mockiflo.com/tools/dynamic-response)**  
+  Interactive template synthesizer to build and validate dynamic mock rules (`{{ $uuid }}`, `{{ $timestamp }}`, `req.body.*`, etc.) before deploying.
+- **[Payload Formatter](https://mockiflo.com/tools/payload-formatter)**  
+  Zero-ad, browser-local JSON & XML beautifier, minifier, and validator.
 
 ---
 
 ## 🚀 Active Roadmap
 
-### 1. Payload Diff & Text Compare
-- Side-by-side visual comparison between expected mock contracts and captured live payloads.
-- JSON key diff highlighting missing fields, extra fields, or mismatched types.
+### 1. cURL to Dynamic Mock & Schema Generator *(In Progress)*
+- Paste any `cURL` command to automatically extract query parameters, headers, and request payloads.
+- Auto-scaffold matching JSON response templates and mock rules in one click.
 
-### 2. OpenAPI / Swagger Specification Importer
-- Upload `openapi.json` or `swagger.yaml` to generate complete workspace mock route collections instantly.
-- Automated dynamic schema synthesis based on OpenAPI example objects and property formats.
+### 2. OpenAPI 3.1 & Postman Auto-Generation *(Queued)*
+- Drag-and-drop OpenAPI (`openapi.json` / `swagger.yaml`) or Postman collection uploads to auto-scaffold complete workspace mock routes.
+- Stateful endpoint schemas and dynamic Faker generators with 1-click execution.
 
-### 3. Outbound Webhook Replay & Forwarding
-- One-click resend for any captured request directly from the console card to another URL.
-- Automated webhook delivery retry simulation with configurable backoff intervals.
+### 3. Outbound Webhook Replay & Scheduled Resend *(Specification)*
+- Replay captured or failed third-party webhooks (Stripe, GitHub, Shopify, etc.) directly to your `localhost` daemon or another target URL.
+- Support for modified headers, payload overrides, and signature emulation.
 
 ---
 

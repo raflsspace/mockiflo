@@ -2,9 +2,15 @@
 
 > **Intercept & Mock HTTP Traffic Instantly**
 
-[Web Console](https://mockiflo.com) • [Documentation](https://mockiflo.com/docs) • [Pricing](https://mockiflo.com/pricing) • [Dynamic Playground](https://mockiflo.com/tools/dynamic-response)
+[Web Console](https://mockiflo.com) • [Documentation](https://mockiflo.com/docs) • [Pricing](https://mockiflo.com/pricing) • [Dynamic Playground](https://mockiflo.com/tools/dynamic-response) • [Text Compare](https://mockiflo.com/tools/text-compare)
 
-A lightweight testing utility to inspect live HTTP traffic, debug webhooks, and synthesize realistic mock responses without configuration friction.
+A lightweight developer utility to inspect live HTTP traffic, debug webhooks, tunnel requests to `localhost`, and synthesize realistic mock responses without configuration friction.
+
+- **Zero Friction:** Launch a Guest Workspace in one click—no login or credit card required.
+- **Privacy by Design:** Live traffic is streamed strictly in-memory over SSE and is never written to a database or disk.
+
+<!-- TODO: Replace with a clean Live Console screenshot or 15-second demo GIF -->
+<!-- ![MockiFlo Live Console](docs/assets/console-preview.png) -->
 
 ---
 
@@ -70,12 +76,16 @@ MockiFlo bridges cloud workspace mocking with local environment debugging throug
 
 ## 🛠️ Built-in Tools
 
+All browser-based utilities run 100% locally with zero ads and zero server uploads:
+
 - **[MockiFlo CLI (`mockiflo`)](docs/tools/cli-reference.md)**  
   Native companion CLI providing persistent authentication (`mockiflo login`) and instant reverse tunneling (`mockiflo tunnel <PORT>`).
 - **[Dynamic Response Playground](https://mockiflo.com/tools/dynamic-response)**  
   Interactive template synthesizer to test mock schemas, variables, and generative payloads before saving rules.
 - **[Payload Formatter](https://mockiflo.com/tools/payload-formatter)**  
   Instant JSON & XML beautifier, minifier, and payload validator.
+- **[Text Compare](https://mockiflo.com/tools/text-compare)**  
+  Side-by-side Git-style diff tool for comparing API responses, JSON configs, and text payloads.
 
 ---
 
@@ -83,9 +93,9 @@ MockiFlo bridges cloud workspace mocking with local environment debugging throug
 
 Features actively being developed for upcoming releases:
 
-- [ ] **Side-by-side text compare and payload diff tool**
-- [ ] **OpenAPI / Swagger specification import for instant rule generation**
-- [ ] **Outbound webhook replay and request forwarding**
+- [ ] **cURL to Dynamic Mock & Schema Generator** *(In Progress)*
+- [ ] **OpenAPI 3.1 & Postman Auto-Generation** *(Queued)*
+- [ ] **Outbound Webhook Replay & Scheduled Resend** *(Specification)*
 
 For detailed architectural notes and release milestones, see [Roadmap & Deployment](docs/deployment/roadmap.md).
 
