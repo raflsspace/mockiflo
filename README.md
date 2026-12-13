@@ -9,8 +9,7 @@ A lightweight developer utility to inspect live HTTP traffic, debug webhooks, tu
 - **Zero Friction:** Launch a Guest Workspace in one click—no login or credit card required.
 - **Privacy by Design:** Live traffic is streamed strictly in-memory over SSE and is never written to a database or disk.
 
-<!-- TODO: Replace with a clean Live Console screenshot or 15-second demo GIF -->
-<!-- ![MockiFlo Live Console](docs/assets/console-preview.png) -->
+![MockiFlo Live Console](docs/assets/console-preview.png)
 
 ---
 
